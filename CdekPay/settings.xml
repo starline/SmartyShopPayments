@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module>
+	<name>
+		Наложеный платеж CDEK
+	</name>
+	<settings>
+		<variable>tax</variable>
+		<name>Налоги ИП %</name>
+	</settings>
+	<settings>
+		<variable>fee</variable>
+		<name>Комиссия CDEK %</name>
+	</settings>
+</module>
