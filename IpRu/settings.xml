@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module>
+	<name>
+		Счет на оплату без НДС - ИП Россия
+	</name>
+	<settings>
+		<variable>recipient</variable>
+		<name>Получатель</name>
+	</settings>
+	<settings>
+		<variable>ipn</variable>
+		<name>ИНН получателя</name>
+	</settings>
+	<settings>
+		<variable>account</variable>
+		<name>Счет получателя</name>
+	</settings>
+	<settings>
+		<variable>bank</variable>
+		<name>Банк получателя</name>
+	</settings>
+	<settings>
+		<variable>bik</variable>
+		<name>БИК</name>
+	</settings>
+	<settings>
+		<variable>ks</variable>
+		<name>К/с</name>
+	</settings>
+	<settings>
+		<variable>recipient_adress</variable>
+		<name>Юр. адрес:</name>
+	</settings>
+	<settings>
+		<variable>banknote</variable>
+		<name>Обозначение валюты</name>
+	</settings>
+	<settings>
+		<variable>pense</variable>
+		<name>Обозначение копеек</name>
+	</settings>
+	<settings>
+		<variable>tax</variable>
+		<name>Налоги ИП % (платит покупатель)</name>
+	</settings>
+	<settings>
+		<variable>tax_inside</variable>
+		<name>Налоги ИП % (платит продавец)</name>
+	</settings>
+</module>
